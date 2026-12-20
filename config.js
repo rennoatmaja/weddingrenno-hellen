@@ -11,7 +11,7 @@ window.WEDDING = {
 
   countdownTo: "2027-01-16T15:30:00+07:00", // samakan dengan tanggal acara utama
   events: [
-    { title: "Akad Nikah", dateTime: "2027-01-16T15:30:00+07:00", durationHours: 1, venueName: "Kajene Forest", venueAddress: "Jl. Siliwangi Cigembang No.50, Purwawinangun, Kec. Kuningan, Kabupaten Kuningan, Jawa Barat", mapUrl: "https://maps.app.goo.gl/8UYj1WtHPibL86F29" },
+    { title: "Akad Nikah", dateTime: "2027-01-16T15:30:00+07:00", durationHours: 0.5, venueName: "Kajene Forest", venueAddress: "Jl. Siliwangi Cigembang No.50, Purwawinangun, Kec. Kuningan, Kabupaten Kuningan, Jawa Barat", mapUrl: "https://maps.app.goo.gl/8UYj1WtHPibL86F29" },
     { title: "Resepsi",    dateTime: "2027-01-16T16:00:00+07:00", durationHours: 3, venueName: "Kajene Forest", venueAddress: "Jl. Siliwangi Cigembang No.50, Purwawinangun, Kec. Kuningan, Kabupaten Kuningan, Jawa Barat", mapUrl: "https://maps.app.goo.gl/8UYj1WtHPibL86F29" }
   ],
 
@@ -22,9 +22,9 @@ window.WEDDING = {
 
   story: [],
 
-  // file yang tidak ada dilewati otomatis
+  // kosongkan ("") bila foto tidak dipakai; file yang tidak ada dilewati otomatis
   heroPhoto: "assets/photos/hero.jpg", groomPhoto: "assets/photos/groom.jpg", bridePhoto: "assets/photos/bride.jpg",
-  storyPhoto: "assets/photos/story.jpg", eventPhoto: "assets/photos/event.jpg",
+  storyPhoto: "", eventPhoto: "",
   gallery: ["assets/photos/1.jpg","assets/photos/2.jpg","assets/photos/3.jpg"],
   music: "assets/music/music.mp3"
 };

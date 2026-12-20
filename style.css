@@ -42,7 +42,6 @@ h1,h2,h3,.title,.btn,.drow b,.count-wish,.card b,.wish b{font-family:"Cormorant 
 .env{--hb:#5f2401;--gold:#b8863b;position:fixed;inset:0;max-width:520px;margin:0 auto;z-index:100;background:#f6ead1;color:var(--hb);display:flex;flex-direction:column;overflow-y:auto;transition:transform 1.4s cubic-bezier(.7,0,.2,1)}
 .env.open{transform:translateY(-100%)}
 .env-in{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2.5rem 1.5rem}
-.gadang{width:min(82%,320px);height:auto;margin-bottom:1.6rem}
 .tw{font:500 1.15rem "Cormorant Garamond",serif;color:var(--hb)}
 .script{font:400 clamp(2.4rem,11vw,3.4rem)/1.2 "Pinyon Script",cursive;margin:.3rem 0 1.4rem;color:var(--hb)}
 .cdate{font:600 1.35rem "Cormorant Garamond",serif;letter-spacing:.12em;color:var(--hb);margin:-.6rem 0 1.4rem}
@@ -65,8 +64,6 @@ h1,h2,h3,.title,.btn,.drow b,.count-wish,.card b,.wish b{font-family:"Cormorant 
 
 /* ---------- Ayat ---------- */
 .ayat{padding-bottom:10rem}
-.ayat::after{content:"";position:absolute;left:0;right:0;bottom:0;aspect-ratio:1000/520;width:80%;margin:0 auto;background:url(assets/img/rumah-gadang.png) center/contain no-repeat;opacity:.2;pointer-events:none}
-.mono{display:block;width:120px;height:auto;margin:0 auto 1rem}
 .verse{font:1.5rem/2.2 Amiri,serif;direction:rtl;margin:1rem 0}
 
 /* ---------- Mempelai ---------- */
