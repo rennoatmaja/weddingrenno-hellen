@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Wedding of Renno &amp; Hellena</title>
+<meta name="description" content="Sabtu, 16 Januari 2027">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Wedding of Renno &amp; Hellena">
+<meta property="og:title" content="The Wedding of Renno &amp; Hellena">
+<meta property="og:description" content="Sabtu, 16 Januari 2027">
+<meta property="og:url" content="https://naufalalazmi.github.io/NAMA-REPO/">
+<meta property="og:image" content="https://naufalalazmi.github.io/NAMA-REPO/assets/photos/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1b0d08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;600&family=Amiri&family=Pinyon+Script&family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="theme-wayang.css">
+</head>
+<body class="locked">
+
+<!-- COVER -->
+<div id="env" class="env">
+  <div class="env-in">
+    <img class="gn-big" src="assets/img/gunungan.webp" alt="" width="130" height="236">
+    <p class="tw">The Wedding Of</p>
+    <h1 class="script"><span data-w="groom"></span> &amp; <span data-w="bride"></span></h1>
+    <p class="cdate"></p>
+    <p class="kyth">Kepada Yth :</p>
+    <p class="gname"><b class="guest">Tamu Undangan</b></p>
+    <p class="kyth">Ditempat</p>
+    <button id="openBtn" class="openbtn" type="button"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6v10H3z"/><path d="M3 10l9 6 9-6"/></svg>Buka Undangan</button>
+  </div>
+</div>
+
+<main>
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <p class="eyebrow">The Wedding of</p>
+    <h1 class="names"><span data-w="groom"></span> &amp; <span data-w="bride"></span></h1>
+    <div class="hframe"><div class="hphoto"><img id="heroImg" alt="" hidden></div></div>
+    <div class="count"><div><b class="cd-d">0</b><small>Hari</small></div><div><b class="cd-h">00</b><small>Jam</small></div><div><b class="cd-m">00</b><small>Menit</small></div><div><b class="cd-s">00</b><small>Detik</small></div></div>
+    <a class="btn dark" href="#acara">Save The Date</a>
+  </section>
+
+  <!-- AYAT -->
+  <section class="cream reveal ayat">
+    <p class="eyebrow">Ar-Rum 21</p>
+    <p class="verse" lang="ar" dir="rtl">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً إِنَّ فِي ذَلِكَ لَآيَاتٍ لِقَوْمٍ يَتَفَكَّرُونَ</p>
+    <p class="lead dk">&ldquo;Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir.&rdquo;</p>
+  </section>
+
+  <!-- COUPLE -->
+  <section id="mempelai" class="dark">
+    <p class="eyebrow">Bismillahirrahmanirrahim</p>
+    <p class="lead">Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud mengundang Bapak/Ibu/Saudara/i dalam acara pernikahan kami.</p>
+    <div class="couple reveal">
+      <div class="arch"><img id="groomImg" alt="" hidden></div>
+      <div class="info">
+        <h2><span data-w="groomTitle"></span> <span data-w="groomFull"></span><small data-w="groomDegree"></small></h2>
+        <p><span data-w="groomChildOrder"></span><br>Bapak <span data-w="groomFather"></span><br>&amp;<br>Ibu <span data-w="groomMother"></span></p>
+        <a class="ig" data-w="groomInstagram" target="_blank" rel="noopener"></a>
+      </div>
+    </div>
+    <div class="couple rev reveal">
+      <div class="arch"><img id="brideImg" alt="" hidden></div>
+      <div class="info">
+        <h2><span data-w="brideTitle"></span> <span data-w="brideFull"></span><small data-w="brideDegree"></small></h2>
+        <p><span data-w="brideChildOrder"></span><br>Bapak <span data-w="brideFather"></span><br>&amp;<br>Ibu <span data-w="brideMother"></span></p>
+        <a class="ig" data-w="brideInstagram" target="_blank" rel="noopener"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS (rendered from config.js) -->
+  <section id="acara" class="cream">
+    <p class="eyebrow">Save The Date</p>
+    <div id="events"></div>
+  </section>
+
+  <!-- LOVE STORY -->
+  <section id="story" class="dark">
+    <p class="eyebrow">Love Story</p>
+    <div class="arch reveal"><img id="storyImg" alt="" hidden></div>
+    <div class="story" id="storyText"></div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="galeri" class="dark" hidden>
+    <p class="eyebrow">Dokumentasi</p>
+    <p class="lead">Sedikit karya fotografi sebagai kenangan yang berharga</p>
+    <p class="eyebrow" data-w="hashtag"></p>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <!-- RSVP + WISHES -->
+  <section id="rsvp" class="cream">
+    <h2 class="title">RESERVASI</h2>
+    <p class="lead dk">Mohon lakukan konfirmasi kehadiran melalui form berikut agar kami bisa menyiapkan kedatangan Bapak/Ibu/Saudara/i</p>
+    <p class="count-wish"><span id="wishCount">0</span> UCAPAN</p>
+    <form id="rsvpForm" class="form" autocomplete="off">
+      <input name="name" placeholder="Nama Tamu" required maxlength="80">
+      <select name="attendance" required>
+        <option value="Attending">Hadir</option>
+        <option value="Not Attending">Tidak Hadir</option>
+      </select>
+      <select name="guests" id="guestsSel" aria-label="Jumlah tamu">
+        <option value="1">1 orang</option><option value="2">2 orang</option><option value="3">3 orang</option><option value="4">4 orang</option><option value="5">5 orang</option>
+      </select>
+      <textarea name="message" rows="4" maxlength="500" placeholder="Tulis ucapan"></textarea>
+      <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn dark" id="sendBtn" type="submit">Kirim</button>
+      <p id="formMsg" class="note" role="status"></p>
+    </form>
+    <div id="wishes" class="wishes"><p class="note">Memuat ucapan…</p></div>
+  </section>
+
+  <!-- GIFT -->
+  <section id="hadiah" class="cream">
+    <p class="eyebrow">Hadiah</p>
+    <h3 class="gift-title">Wanna give us some gifts?</h3>
+    <p class="lead dk">Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Namun jika memberi adalah ungkapan tanda kasih Anda, Anda dapat memberi kado secara cashless.</p>
+    <div id="banks"></div>
+    <div class="card" id="giftCard"><small>Alamat Pengiriman Kado</small><span data-w="giftAddress"></span></div>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="closing">
+    <div class="closing-in">
+      <img class="gn-big" src="assets/img/gunungan.webp" alt="" width="130" height="236">
+      <p>Merupakan kebahagiaan dan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+      <h2 class="names"><span data-w="groom"></span> &amp; <span data-w="bride"></span></h2>
+      <p class="small">Wassalamu’alaikum Warahmatullahi Wabarakatuh</p>
+    </div>
+  </section>
+</main>
+
+<nav class="side" aria-label="Navigasi">
+  <a href="#hero" aria-label="Beranda"><svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg></a>
+  <a href="#mempelai" aria-label="Mempelai"><svg viewBox="0 0 24 24"><path d="M12 21l-1.5-1.3C5.4 15.4 2 12.3 2 8.5 2 5.4 4.4 3 7.5 3c1.7 0 3.4.8 4.5 2.1C13.1 3.8 14.8 3 16.5 3 19.6 3 22 5.4 22 8.5c0 3.8-3.4 6.9-8.5 11.2z"/></svg></a>
+  <a href="#acara" aria-label="Acara"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 11h-5V7h2v4h3z"/></svg></a>
+  <a href="#galeri" aria-label="Galeri"><svg viewBox="0 0 24 24"><path d="M21 19V5H3v14zM8.5 13.5l2.5 3 3.5-4.5 4.5 6H5z"/></svg></a>
+  <a href="#rsvp" aria-label="RSVP"><svg viewBox="0 0 24 24"><path d="M20 2H4a2 2 0 00-2 2v18l4-4h14a2 2 0 002-2V4a2 2 0 00-2-2z"/></svg></a>
+  <a href="#hadiah" aria-label="Hadiah"><svg viewBox="0 0 24 24"><path d="M20 7h-2.2c.1-.3.2-.6.2-1a3 3 0 00-3-3c-1.3 0-2.4.8-3 2-.6-1.2-1.7-2-3-2a3 3 0 00-3 3c0 .4.1.7.2 1H4v4h1v9h14v-9h1z"/></svg></a>
+</nav>
+
+<div class="bar">
+  <svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5z"/></svg>
+  <span><small>Special to:</small><b class="guest">Nama Tamu</b></span>
+</div>
+<button id="musicBtn" class="music" aria-label="Putar musik" hidden>♪</button>
+<audio id="bgm" loop preload="none"></audio>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

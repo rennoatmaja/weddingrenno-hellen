@@ -1,0 +1,141 @@
+/* ============================================================
+   Gaya undangan pernikahan
+   Urutan: variabel > dasar > komponen > bagian halaman > responsif
+   ============================================================ */
+
+/* ---------- Variabel & dasar ---------- */
+:root{
+  --brown:#4d0505; --maroon:#4d0505; --gold:#c9a24b; --ink:#2a1812;
+  --hb:#5a3526;                                   /* cokelat teks utama */
+  --cg:linear-gradient(180deg,#f7eed9,#f1e4c8);   /* latar krem gradasi */
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:"Josefin Sans",sans-serif;font-weight:300;background:#f4e9d0;color:var(--ink);line-height:1.7}
+body.locked{overflow:hidden;height:100vh}
+main{max-width:520px;margin:0 auto;overflow:hidden;background:var(--cg)}
+section{padding:3.5rem 1.5rem;text-align:center;position:relative}
+.cream{background:var(--cg)}
+.dark,.closing{--gold:#b8863b;background:var(--cg);color:var(--hb)}
+h1,h2,h3,.title,.btn,.drow b,.count-wish,.card b,.wish b{font-family:"Cormorant Garamond",serif;font-weight:600}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* ---------- Komponen umum ---------- */
+.eyebrow{font:500 1.3rem "Cormorant Garamond",serif;letter-spacing:.04em;color:var(--hb);margin-bottom:.8rem}
+.title{font-size:2rem;color:var(--maroon);margin-bottom:.6rem}
+.lead{max-width:420px;margin:0 auto 1.2rem;font-size:.98rem}.lead.dk{color:var(--ink)}
+.names{font:400 clamp(2.7rem,12.5vw,3.7rem)/1.2 "Pinyon Script",cursive;letter-spacing:0;margin:.4rem 0 1.2rem}
+.btn{display:inline-block;margin-top:1rem;padding:.75rem 1.8rem;border:1px solid var(--gold);background:var(--gold);color:var(--brown);text-decoration:none;font-size:1.1rem;letter-spacing:.05em;cursor:pointer;border-radius:2px;transition:.2s}
+.btn.dark{background:var(--brown);color:var(--gold);border-color:var(--brown)}
+.btn.sm{padding:.4rem 1rem;font-size:.8rem;margin-top:.6rem}
+.btn:hover{filter:brightness(1.15)}
+.arch{width:200px;height:260px;margin:0 auto;border:3px solid var(--gold);border-radius:100px 100px 6px 6px;overflow:hidden;background:rgba(201,162,75,.15)}
+.arch img{width:100%;height:100%;object-fit:cover;display:block}
+.card{max-width:380px;margin:1rem auto;border:1px solid var(--gold);padding:1.2rem;background:#fffaf0;display:grid;gap:.2rem}
+.card[hidden]{display:none}
+.card small{color:var(--maroon);letter-spacing:.1em}
+.card b{font:600 1.3rem "Cormorant Garamond",serif;letter-spacing:.05em}
+.card .bl{height:36px;width:auto;max-width:160px;margin:0 auto .5rem;display:block;object-fit:contain}
+.reveal{opacity:0;transform:translateY(16px);transition:.8s}.reveal.in{opacity:1;transform:none}
+
+/* ---------- Cover ---------- */
+.env{--hb:#5f2401;--gold:#b8863b;position:fixed;inset:0;max-width:520px;margin:0 auto;z-index:100;background:#f6ead1;color:var(--hb);display:flex;flex-direction:column;overflow-y:auto;transition:transform 1.4s cubic-bezier(.7,0,.2,1)}
+.env.open{transform:translateY(-100%)}
+.env-in{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2.5rem 1.5rem}
+.gadang{width:min(82%,320px);height:auto;margin-bottom:1.6rem}
+.tw{font:500 1.15rem "Cormorant Garamond",serif;color:var(--hb)}
+.script{font:400 clamp(2.4rem,11vw,3.4rem)/1.2 "Pinyon Script",cursive;margin:.3rem 0 1.4rem;color:var(--hb)}
+.cdate{font:600 1.35rem "Cormorant Garamond",serif;letter-spacing:.12em;color:var(--hb);margin:-.6rem 0 1.4rem}
+.kyth{font:500 1.15rem "Cormorant Garamond",serif;color:var(--hb)}
+.gname{font:400 1.6rem "Cormorant Garamond",serif;margin:.1rem 0 .9rem;color:var(--hb)}.gname b{font-weight:400}
+.openbtn{display:inline-flex;align-items:center;gap:.5rem;margin-top:.8rem;padding:.6rem 1rem;border:0;border-radius:6px;background:var(--hb);color:#f6ead1;font:500 .85rem Poppins,sans-serif;cursor:pointer}
+.openbtn:hover{filter:brightness(1.08)}
+
+/* ---------- Hero ---------- */
+.hero{--gold:#b8863b;background:var(--cg);color:var(--hb);padding:2.6rem 1.5rem 3rem}
+.hero .eyebrow{margin-bottom:.6rem}
+.hero .names{color:var(--hb);margin:.2rem 0 1.8rem}
+.hframe{width:min(72%,260px);aspect-ratio:2/3;margin:0 auto 1.6rem;padding:7px;border:1px solid var(--gold);border-radius:999px}
+.hphoto{width:100%;height:100%;border:4px solid var(--gold);border-radius:999px;overflow:hidden;background:var(--hb)}
+.hphoto img{width:100%;height:100%;object-fit:cover;display:block}
+.hero .btn.dark{background:var(--hb);color:#f5ecd9;border-color:var(--hb)}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem;max-width:300px;margin:0 auto 1rem}
+.count b{display:block;font:600 2.4rem/1.1 "Cormorant Garamond",serif;color:var(--hb)}
+.count small{font:500 1.05rem "Cormorant Garamond",serif;letter-spacing:.05em;color:var(--hb)}
+
+/* ---------- Ayat ---------- */
+.ayat{padding-bottom:10rem}
+.ayat::after{content:"";position:absolute;left:0;right:0;bottom:0;aspect-ratio:1000/520;width:80%;margin:0 auto;background:url(assets/img/rumah-gadang.png) center/contain no-repeat;opacity:.2;pointer-events:none}
+.mono{display:block;width:120px;height:auto;margin:0 auto 1rem}
+.verse{font:1.5rem/2.2 Amiri,serif;direction:rtl;margin:1rem 0}
+
+/* ---------- Mempelai ---------- */
+.couple{display:flex;flex-direction:column;align-items:center;gap:1rem;margin:2.2rem 0}
+.couple .info{flex:1;min-width:0}
+.couple h2{font-size:1.6rem;line-height:1.2;color:var(--hb);margin-bottom:.5rem;text-wrap:balance}
+.couple h2 small{display:block;font-size:inherit}   /* gelar belakang di baris sendiri */
+.couple .info p{line-height:1.5;margin-bottom:.5rem;font-size:.95rem}
+.ig{color:var(--hb);font-size:.9rem}
+
+/* ---------- Acara ---------- */
+.event{margin:2rem 0}
+.datecard{background:var(--brown) var(--ev,none) center/cover;color:#f5ecd9;border:1px solid var(--gold);padding:1.6rem 1rem;position:relative;isolation:isolate}
+.datecard::before{content:"";position:absolute;inset:0;background:rgba(42,24,18,.72);z-index:-1}
+.datecard h3{color:var(--gold);font-size:1.7rem}
+.dline{height:1px;background:var(--gold);margin:.8rem auto;width:70%}
+.drow{display:flex;justify-content:center;align-items:center;gap:1rem}.drow b{font-size:3.4rem;line-height:1;color:var(--gold)}
+.time{font-size:1.05rem}.dlink{display:inline-block;margin-top:.6rem;color:var(--gold);font-size:.9rem}
+.venue-name{margin:1.2rem 0 .2rem;color:var(--maroon)}
+.addr{display:block;margin:1rem auto;max-width:360px;color:var(--ink);text-underline-offset:4px}
+.map iframe{width:100%;height:240px;border:2px solid var(--gold);margin:.6rem 0}
+
+/* ---------- Love story & galeri ---------- */
+.story{margin-top:1.8rem}.story p{margin-bottom:1rem;text-align:justify;hyphens:auto}
+#galeri[hidden]{display:none}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:1rem}
+.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover;border:2px solid var(--gold);display:block}
+.gallery img:first-child{grid-column:span 2;aspect-ratio:4/3}
+
+/* ---------- RSVP & ucapan ---------- */
+.count-wish{font:600 1.1rem "Cormorant Garamond",serif;color:var(--maroon);margin-bottom:1rem}
+.form{display:grid;gap:.8rem;max-width:420px;margin:0 auto;text-align:left}
+input,select,textarea{width:100%;font:inherit;padding:.75rem;border:1px solid var(--gold);background:#fffaf0;color:var(--ink);border-radius:2px}
+.hp{position:absolute;left:-9999px}
+.note{font-size:.9rem;text-align:center;min-height:1.2rem}
+.wishes{max-width:420px;margin:2rem auto 0;max-height:420px;overflow-y:auto;display:grid;gap:.7rem;text-align:left}
+.wish{border-left:3px solid var(--gold);background:#fffaf0;padding:.5rem 1rem}
+.wish b{display:block;color:var(--maroon)}
+.wish q{quotes:"\201C" "\201D"}
+
+/* ---------- Hadiah ---------- */
+.gift-title{font-size:2rem;color:var(--maroon);margin-bottom:.8rem}
+
+/* ---------- Penutup ---------- */
+.closing{text-align:center;padding-top:2rem}
+.closing-in{padding:1.5rem 1.5rem 3rem}
+.closing .names{color:var(--hb)}
+.small{font-size:.9rem}
+
+/* ---------- Navigasi, label tamu, musik ---------- */
+.side,.bar,.music{--gold:#e8d9b5}
+.side{position:fixed;right:max(.5rem,calc(50vw - 258px));top:50%;transform:translateY(-50%);z-index:30;display:flex;flex-direction:column;gap:.4rem}
+.side a{width:34px;height:34px;border-radius:50%;background:var(--brown);border:1px solid var(--gold);display:grid;place-items:center}
+.side svg{width:16px;height:16px;fill:var(--gold)}
+.bar{position:fixed;left:max(.6rem,calc(50vw - 256px));bottom:.8rem;z-index:30;display:flex;align-items:center;gap:.5rem;background:var(--brown);color:#f5ecd9;border:1px solid var(--gold);border-radius:30px;padding:.35rem .9rem .35rem .6rem;font-size:.75rem;line-height:1.2}
+.bar svg{width:18px;height:18px;fill:var(--gold)}.bar small{display:block}.bar b{font-weight:600}
+.music{position:fixed;right:max(.6rem,calc(50vw - 256px));bottom:.8rem;z-index:30;width:42px;height:42px;border-radius:50%;border:1px solid var(--gold);background:var(--brown);color:var(--gold);font-size:1.1rem;cursor:pointer}
+.music.on{animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ---------- Responsif & aksesibilitas ---------- */
+@media(min-width:420px){
+  .couple{flex-direction:row;text-align:left}
+  .couple.rev{flex-direction:row-reverse;text-align:right}
+  .arch{flex:none;width:170px;height:225px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* penanda hadir / tidak hadir di ucapan */
+.wish .tag{display:inline-block;margin-left:.5rem;padding:.05rem .6rem;border-radius:999px;font:500 .72rem/1.5 "Josefin Sans",sans-serif;letter-spacing:.04em;vertical-align:middle}
+.wish .tag.ya{background:#dcefd9;color:#2e6b3a}
+.wish .tag.tidak{background:#f3d9d6;color:#8a2c26}

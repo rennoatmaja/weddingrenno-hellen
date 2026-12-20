@@ -1,0 +1,71 @@
+/* ============================================================
+   Tema Wayang (gelap sogan + emas) - dimuat setelah style.css.
+   Hapus baris <link> theme-wayang.css di index.html untuk kembali ke tema lama.
+   ============================================================ */
+:root{--brown:#1b0d08;--maroon:#e4c273;--gold:#d4af5a;--ink:#f1e2bd;--hb:#f1e2bd;--cg:linear-gradient(180deg,#2a1710,#1d0f09);--gn:url(assets/img/gunungan.webp);--bt:url(assets/img/ornamen.webp)}
+body{background:#120905;color:var(--ink)}
+main{background:var(--cg)}
+.cream{background:linear-gradient(180deg,#2a1710,#1d0f09)}
+.dark,.hero,.closing{--gold:#d4af5a;background:linear-gradient(180deg,#1d0f09,#2f1a10);color:var(--hb)}
+.eyebrow{color:#e4c273;letter-spacing:.08em}
+.names,.script{color:#e4c273}
+.hero .names,.closing .names{color:#e4c273}
+.lead.dk,.addr{color:var(--ink)}
+/* ornamen: gunungan di atas tiap bagian, pita batik di bawahnya */
+main section:not(.hero)::before{content:"";display:block;width:30px;height:54px;margin:0 auto 1.2rem;background:var(--gn) center/contain no-repeat}
+section::after{content:"";position:absolute;left:0;right:0;bottom:0;height:18px;background:var(--bt) repeat-x center/auto 18px;opacity:.9;pointer-events:none;aspect-ratio:auto;width:auto;margin:0}
+.ayat{padding-bottom:3.5rem}
+.mono{background:#f1e2bd;border-radius:999px;padding:.5rem 1rem;width:150px}
+.gn-big{display:block;width:min(34%,130px);height:auto;margin:0 auto 1.4rem;filter:drop-shadow(0 0 14px rgba(212,175,90,.3))}
+/* foto berbingkai bentuk gunungan */
+.arch,.hframe{--g:polygon(50% 0,62% 9%,80% 15%,100% 38%,100% 100%,0 100%,0 38%,20% 15%,38% 9%);border:0;border-radius:0;padding:4px;background:#d4af5a;clip-path:var(--g)}
+.arch{height:270px}
+.hframe{padding:5px}
+.arch img,.hphoto{clip-path:var(--g);border:0;border-radius:0;background:#1b0d08}
+/* cover */
+.env{--hb:#f1e2bd;--gold:#d4af5a;color:var(--hb);background:radial-gradient(ellipse at 50% 28%,#5a331b,#1b0d08 72%)}
+.env::before,.env::after{content:"";position:absolute;left:0;right:0;height:20px;background:var(--bt) repeat-x center/auto 20px}
+.env::before{top:8px}.env::after{bottom:8px}
+.tw,.kyth,.cdate,.gname{color:#f1e2bd}
+.script{color:#e4c273}
+.openbtn{background:#d4af5a;color:#1b0d08;font-weight:500}
+/* tombol, kartu, form */
+.btn,.btn.dark,.hero .btn.dark{background:#d4af5a;color:#1b0d08;border-color:#d4af5a}
+.card,.wish{background:rgba(241,226,189,.07);color:var(--ink)}
+.card small{color:#e4c273}
+input,select,textarea{background:rgba(241,226,189,.08);color:var(--ink);border-color:#d4af5a}
+input::placeholder,textarea::placeholder{color:rgba(241,226,189,.6)}
+option{background:#1b0d08;color:#f1e2bd}
+.count>div{border:1px solid #d4af5a;padding:.5rem 0;background:rgba(0,0,0,.25)}
+.count b{color:#e4c273}
+.datecard{background-color:#120905}
+.map iframe,.gallery img{border-color:#d4af5a}
+.wish b,.count-wish,.gift-title,.title,.venue-name{color:#e4c273}
+/* cover: beri ruang agar tombol tidak tertimpa pita batik */
+.env-in{padding:2.6rem 1.5rem 4.2rem}
+.openbtn{margin:.8rem 0 .4rem}
+
+/* cover satu layar: tanpa scroll, pita batik di bawah tombol */
+.env{overflow:hidden}
+.env-in{min-height:0;padding:clamp(1.4rem,4.5vh,2.6rem) 1.5rem clamp(3rem,8vh,4rem)}
+.env .gn-big{width:auto;height:min(30vh,236px);max-width:60%;margin-bottom:clamp(.5rem,2vh,1.4rem)}
+.env .script{margin:.2rem 0 clamp(.5rem,2vh,1.2rem)}
+.env .cdate{margin:0 0 clamp(.5rem,2vh,1.2rem)}
+.env .openbtn{margin:clamp(.4rem,1.5vh,.8rem) 0 0}
+@media(max-height:700px){.env .tw,.env .kyth{font-size:1rem}.env .gname{font-size:1.3rem;margin-bottom:.4rem}.env .script{font-size:2.3rem}.env .cdate{font-size:1.15rem}}
+
+/* bingkai foto melengkung (lembut) */
+.arch,.hframe{clip-path:none;border-radius:50% 50% 10px 10px / 36% 36% 10px 10px}
+.arch img,.hphoto{clip-path:none;border-radius:50% 50% 6px 6px / 36% 36% 6px 6px}
+.hframe{width:min(80%,300px);aspect-ratio:3/4}
+
+/* gunungan kecil tampil di tiap bagian, kecuali bagian penutup (di sana hanya gunungan besar) */
+main section.closing:not(.hero)::before{content:none;display:none}
+/* ayat Ar-Rum: bagian tersendiri, terpisah dari profil mempelai */
+.ayat{background:radial-gradient(ellipse at 50% 40%,#43271a,#1d0f09 75%);padding-bottom:4.5rem}
+.ayat::after{background:var(--bt) repeat-x center/auto 18px;opacity:.9;width:auto;aspect-ratio:auto;margin:0}
+#mempelai{padding-top:3.5rem}
+.eyebrow:empty{display:none}
+/* galeri: foto landscape, satu kolom */
+.gallery{grid-template-columns:1fr;gap:.9rem}
+.gallery img,.gallery img:first-child{grid-column:auto;aspect-ratio:3/2;border-radius:14px}
